@@ -1,4 +1,4 @@
-# The Quest for a Reliable, Robust, Repairable Raspberry Pi-based Weather Station
+
 Project Initialized October 2019.
 Project opened to public on Github February 2020.
 ![RRRRPWS on the pole.](./Pics/RRRRPWS-on-the-pole.jpg)  ![Output as seen in browser.](./Pics/Output-to-browser.jpg)
