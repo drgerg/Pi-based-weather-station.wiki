@@ -1,7 +1,7 @@
 
 Project Initialized October 2019.
 Project opened to public on Github February 2020.
-![Weather Station on the pole](../Pics/RRRRPWS-on-the-pole.jpg)
+![Weather Station on the pole](./blob/master/Pics/RRRRPWS-on-the-pole.jpg)
 
 My station is up and running.  It works.  I get good, accurate, stable readings for temperature, pressure, humidity, wind speed, wind direction.  The tipping bucket rain gauge works, but my code is still incomplete for rainfall. I'm adding a rain detector to trigger the start of rainfall data.
 
